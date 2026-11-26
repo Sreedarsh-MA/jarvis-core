@@ -1,0 +1,754 @@
+{
+  "when": "2026-10-25T22:55:52",
+  "cases": 28,
+  "summaries": [
+    {
+      "model": "granite4.1:3b",
+      "base_model": "granite4.1:3b",
+      "think": null,
+      "passed": 27,
+      "total": 28,
+      "pass_pct": 96.4,
+      "tool_acc_pct": 96.4,
+      "args_acc_pct": 96.2,
+      "overtrigger": 0,
+      "extra_calls": 0,
+      "warmup_s": 10.46,
+      "load_s": 8.06,
+      "size_gb": 2.18,
+      "vram_gb": 2.18,
+      "ram_pct_before": 76.0,
+      "ram_after_mb": 5806.0,
+      "avg_wall_s": 12.69,
+      "p95_wall_s": 23.64,
+      "avg_tok_s": 17.4,
+      "avg_schemas": 16.7,
+      "errors": 0
+    }
+  ],
+  "results": {
+    "granite4.1:3b": [
+      {
+        "id": "chat_hello",
+        "prompt": "hey jarvis, how's it going?",
+        "expected": null,
+        "gated": true,
+        "schema_count": 0,
+        "calls": [],
+        "content": "Hello! I'm doing well, thank you. How may I assist you today?",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 14.537,
+        "tok_per_s": 26.4,
+        "eval_tokens": 18,
+        "prompt_tokens": 192,
+        "ram_delta_mb": -355.6
+      },
+      {
+        "id": "chat_concept",
+        "prompt": "what is the difference between a list and a tuple in python?",
+        "expected": null,
+        "gated": true,
+        "schema_count": 0,
+        "calls": [],
+        "content": "In Python, a list is mutable, meaning you can change its elements after creation, while a tuple is immutable, meaning its elements cannot be changed once defined. Lists are defined with square brackets `[]`, and tuples with parentheses `()`. For example, `[1, 2, 3]` is a list, and `(1, 2, 3)` is a t",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 20.361,
+        "tok_per_s": 14.6,
+        "eval_tokens": 102,
+        "prompt_tokens": 196,
+        "ram_delta_mb": -39.3
+      },
+      {
+        "id": "sys_stats",
+        "prompt": "how much RAM and CPU is being used right now?",
+        "expected": "get_system_stats",
+        "gated": true,
+        "schema_count": 24,
+        "calls": [
+          {
+            "name": "get_system_stats",
+            "args": {}
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 23.641,
+        "tok_per_s": 17.2,
+        "eval_tokens": 17,
+        "prompt_tokens": 1374,
+        "ram_delta_mb": -293.6
+      },
+      {
+        "id": "sys_battery",
+        "prompt": "what's my battery level?",
+        "expected": "get_battery",
+        "gated": true,
+        "schema_count": 24,
+        "calls": [
+          {
+            "name": "get_battery",
+            "args": {}
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 3.361,
+        "tok_per_s": 17.8,
+        "eval_tokens": 16,
+        "prompt_tokens": 1369,
+        "ram_delta_mb": 5.2
+      },
+      {
+        "id": "sys_volume",
+        "prompt": "turn up the volume",
+        "expected": "set_volume",
+        "gated": true,
+        "schema_count": 24,
+        "calls": [
+          {
+            "name": "set_volume",
+            "args": {
+              "action": "up"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 3.621,
+        "tok_per_s": 17.8,
+        "eval_tokens": 20,
+        "prompt_tokens": 1367,
+        "ram_delta_mb": 2.2
+      },
+      {
+        "id": "sys_lock",
+        "prompt": "lock my screen",
+        "expected": "lock_screen",
+        "gated": true,
+        "schema_count": 25,
+        "calls": [
+          {
+            "name": "lock_screen",
+            "args": {}
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 6.467,
+        "tok_per_s": 18.3,
+        "eval_tokens": 16,
+        "prompt_tokens": 1423,
+        "ram_delta_mb": 7.0
+      },
+      {
+        "id": "sys_launch",
+        "prompt": "open notepad",
+        "expected": "launch_app",
+        "gated": true,
+        "schema_count": 17,
+        "calls": [
+          {
+            "name": "launch_app",
+            "args": {
+              "app": "notepad"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 13.547,
+        "tok_per_s": 17.8,
+        "eval_tokens": 21,
+        "prompt_tokens": 1452,
+        "ram_delta_mb": 118.8
+      },
+      {
+        "id": "sys_kill",
+        "prompt": "kill chrome",
+        "expected": "kill_process",
+        "gated": true,
+        "schema_count": 33,
+        "calls": [
+          {
+            "name": "kill_process",
+            "args": {
+              "pid_or_name": "chrome"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 16.632,
+        "tok_per_s": 17.5,
+        "eval_tokens": 22,
+        "prompt_tokens": 2160,
+        "ram_delta_mb": 91.1
+      },
+      {
+        "id": "sys_screen",
+        "prompt": "look at my screen and tell me if there's an error dialog",
+        "expected": "see_screen",
+        "gated": true,
+        "schema_count": 10,
+        "calls": [
+          {
+            "name": "see_screen",
+            "args": {
+              "question": "Is there an error dialog visible on the screen?"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 22.216,
+        "tok_per_s": 14.5,
+        "eval_tokens": 29,
+        "prompt_tokens": 924,
+        "ram_delta_mb": -52.5
+      },
+      {
+        "id": "sys_clipboard",
+        "prompt": "copy this to my clipboard: meeting moved to 4pm",
+        "expected": "set_clipboard",
+        "gated": true,
+        "schema_count": 36,
+        "calls": [
+          {
+            "name": "set_clipboard",
+            "args": {
+              "text": "meeting moved to 4pm"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 32.218,
+        "tok_per_s": 16.5,
+        "eval_tokens": 26,
+        "prompt_tokens": 2154,
+        "ram_delta_mb": -253.6
+      },
+      {
+        "id": "file_folder",
+        "prompt": "create a folder called Project Backups on my Desktop",
+        "expected": "create_folder",
+        "gated": true,
+        "schema_count": 16,
+        "calls": [
+          {
+            "name": "create_folder",
+            "args": {
+              "path": "C:\\Users\\sreed\\Desktop\\Project Backups"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 11.408,
+        "tok_per_s": 17.4,
+        "eval_tokens": 31,
+        "prompt_tokens": 1274,
+        "ram_delta_mb": 156.8
+      },
+      {
+        "id": "file_find",
+        "prompt": "find all PDF files in my Downloads folder",
+        "expected": "find_files",
+        "gated": true,
+        "schema_count": 17,
+        "calls": [
+          {
+            "name": "find_files",
+            "args": {
+              "pattern": "*.pdf",
+              "folder": "C:\\Users\\sreed\\Downloads"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 9.186,
+        "tok_per_s": 17.4,
+        "eval_tokens": 33,
+        "prompt_tokens": 1361,
+        "ram_delta_mb": 5.8
+      },
+      {
+        "id": "file_zip",
+        "prompt": "zip the folder C:\\Users\\sreed\\Documents\\reports",
+        "expected": "zip_folder",
+        "gated": true,
+        "schema_count": 17,
+        "calls": [
+          {
+            "name": "zip_folder",
+            "args": {
+              "folder": "C:\\Users\\sreed\\Documents\\reports",
+              "output_zip": "C:\\Users\\sreed\\Documents\\reports.zip"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 5.37,
+        "tok_per_s": 17.2,
+        "eval_tokens": 46,
+        "prompt_tokens": 1365,
+        "ram_delta_mb": -12.1
+      },
+      {
+        "id": "file_move",
+        "prompt": "move report.docx from my Downloads folder to Documents",
+        "expected": "move_files",
+        "gated": true,
+        "schema_count": 18,
+        "calls": [
+          {
+            "name": "move_files",
+            "args": {
+              "source": "C:\\Users\\sreed\\Downloads\\report.docx",
+              "destination": "C:\\Users\\sreed\\Documents"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 11.225,
+        "tok_per_s": 17.2,
+        "eval_tokens": 44,
+        "prompt_tokens": 1414,
+        "ram_delta_mb": 123.5
+      },
+      {
+        "id": "file_rename",
+        "prompt": "rename all the files in C:\\Photos replacing IMG_ with Vacation_",
+        "expected": "bulk_rename",
+        "gated": true,
+        "schema_count": 16,
+        "calls": [
+          {
+            "name": "bulk_rename",
+            "args": {
+              "folder": "C:\\Photos",
+              "find": "IMG_",
+              "replace_with": "Vacation_"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 8.853,
+        "tok_per_s": 17.0,
+        "eval_tokens": 37,
+        "prompt_tokens": 1278,
+        "ram_delta_mb": 15.5
+      },
+      {
+        "id": "file_unzip",
+        "prompt": "extract C:\\Users\\sreed\\Downloads\\archive.zip to the same folder",
+        "expected": "unzip_file",
+        "gated": true,
+        "schema_count": 16,
+        "calls": [
+          {
+            "name": "unzip_file",
+            "args": {
+              "destination": "C:\\Users\\sreed\\Downloads",
+              "zip_path": "C:\\Users\\sreed\\Downloads\\archive.zip"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 5.326,
+        "tok_per_s": 16.9,
+        "eval_tokens": 45,
+        "prompt_tokens": 1279,
+        "ram_delta_mb": 6.5
+      },
+      {
+        "id": "web_search",
+        "prompt": "search the web for the latest Windows 11 update issues",
+        "expected": "web_search",
+        "gated": true,
+        "schema_count": 27,
+        "calls": [
+          {
+            "name": "web_search",
+            "args": {
+              "query": "latest Windows 11 update issues",
+              "max_results": 10
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 16.367,
+        "tok_per_s": 17.1,
+        "eval_tokens": 32,
+        "prompt_tokens": 1643,
+        "ram_delta_mb": 22.4
+      },
+      {
+        "id": "web_browse",
+        "prompt": "summarize the page at https://example.com/news",
+        "expected": "web_browse",
+        "gated": true,
+        "schema_count": 9,
+        "calls": [
+          {
+            "name": "web_browse",
+            "args": {
+              "url": "https://example.com/news",
+              "visible": true
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 9.243,
+        "tok_per_s": 17.9,
+        "eval_tokens": 30,
+        "prompt_tokens": 905,
+        "ram_delta_mb": 118.5
+      },
+      {
+        "id": "doc_pdf",
+        "prompt": "read this PDF and summarize it: C:\\Users\\sreed\\Documents\\notes.pdf",
+        "expected": "read_document",
+        "gated": true,
+        "schema_count": 17,
+        "calls": [
+          {
+            "name": "read_document",
+            "args": {
+              "path": "C:\\Users\\sreed\\Documents\\notes.pdf",
+              "max_chars": 500
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 9.67,
+        "tok_per_s": 16.7,
+        "eval_tokens": 37,
+        "prompt_tokens": 1370,
+        "ram_delta_mb": -6.8
+      },
+      {
+        "id": "doc_xlsx",
+        "prompt": "summarize this spreadsheet: C:\\Users\\sreed\\Documents\\budget.xlsx",
+        "expected": "read_document",
+        "gated": true,
+        "schema_count": 6,
+        "calls": [
+          {
+            "name": "read_document",
+            "args": {
+              "path": "C:\\Users\\sreed\\Documents\\budget.xlsx"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 4.968,
+        "tok_per_s": 16.8,
+        "eval_tokens": 30,
+        "prompt_tokens": 641,
+        "ram_delta_mb": -14.9
+      },
+      {
+        "id": "code_traceback",
+        "prompt": "explain this traceback: ZeroDivisionError: division by zero",
+        "expected": "explain_error",
+        "gated": true,
+        "schema_count": 8,
+        "calls": [
+          {
+            "name": "explain_error",
+            "args": {
+              "error_text": "ZeroDivisionError: division by zero"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 20.999,
+        "tok_per_s": 15.0,
+        "eval_tokens": 27,
+        "prompt_tokens": 835,
+        "ram_delta_mb": -153.7
+      },
+      {
+        "id": "sec_breach",
+        "prompt": "check if my password 'correct-horse-battery' has been breached",
+        "expected": "breach_check",
+        "gated": true,
+        "schema_count": 25,
+        "calls": [
+          {
+            "name": "breach_check",
+            "args": {
+              "password": "correct-horse-battery"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 25.164,
+        "tok_per_s": 16.8,
+        "eval_tokens": 25,
+        "prompt_tokens": 1466,
+        "ram_delta_mb": -272.7
+      },
+      {
+        "id": "tutor_quiz",
+        "prompt": "make me a quiz on subnetting",
+        "expected": "quiz_me",
+        "gated": true,
+        "schema_count": 8,
+        "calls": [
+          {
+            "name": "quiz_me",
+            "args": {
+              "total": 5,
+              "difficulty": "medium",
+              "num_questions": 5,
+              "score": 0,
+              "topic": "subnetting"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 9.356,
+        "tok_per_s": 17.3,
+        "eval_tokens": 46,
+        "prompt_tokens": 772,
+        "ram_delta_mb": 97.6
+      },
+      {
+        "id": "brief_morning",
+        "prompt": "give me my morning brief",
+        "expected": "morning_brief",
+        "gated": true,
+        "schema_count": 7,
+        "calls": [
+          {
+            "name": "morning_brief",
+            "args": {
+              "city": ""
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 6.88,
+        "tok_per_s": 18.1,
+        "eval_tokens": 21,
+        "prompt_tokens": 692,
+        "ram_delta_mb": 64.8
+      },
+      {
+        "id": "mcp_list",
+        "prompt": "list the tools on the demo MCP server",
+        "expected": "mcp_list_tools",
+        "gated": true,
+        "schema_count": 8,
+        "calls": [
+          {
+            "name": "mcp_servers",
+            "args": {}
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": false,
+        "args_ok": false,
+        "count_ok": true,
+        "strict": false,
+        "wall_s": 6.086,
+        "tok_per_s": 18.0,
+        "eval_tokens": 17,
+        "prompt_tokens": 729,
+        "ram_delta_mb": 3.6
+      },
+      {
+        "id": "github_status",
+        "prompt": "check my GitHub status",
+        "expected": "github_status",
+        "gated": true,
+        "schema_count": 13,
+        "calls": [
+          {
+            "name": "github_status",
+            "args": {
+              "repo_path": ""
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 9.169,
+        "tok_per_s": 17.6,
+        "eval_tokens": 20,
+        "prompt_tokens": 1038,
+        "ram_delta_mb": 55.7
+      },
+      {
+        "id": "helpdesk_gen",
+        "prompt": "generate today's helpdesk tickets",
+        "expected": "helpdesk_generate",
+        "gated": true,
+        "schema_count": 11,
+        "calls": [
+          {
+            "name": "helpdesk_generate",
+            "args": {
+              "count": 20
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 7.984,
+        "tok_per_s": 17.5,
+        "eval_tokens": 21,
+        "prompt_tokens": 870,
+        "ram_delta_mb": 127.2
+      },
+      {
+        "id": "sched_create",
+        "prompt": "create a scheduled task called Backup at 22:30 that runs C:\\backup.bat",
+        "expected": "create_scheduled_task",
+        "gated": true,
+        "schema_count": 35,
+        "calls": [
+          {
+            "name": "create_scheduled_task",
+            "args": {
+              "task_name": "Backup",
+              "command": "C:\\backup.bat",
+              "time_hhmm": "22:30"
+            }
+          }
+        ],
+        "content": "",
+        "error": null,
+        "tool_ok": true,
+        "args_ok": true,
+        "count_ok": true,
+        "strict": true,
+        "wall_s": 21.345,
+        "tok_per_s": 16.8,
+        "eval_tokens": 43,
+        "prompt_tokens": 2108,
+        "ram_delta_mb": 74.2
+      }
+    ]
+  }
+}

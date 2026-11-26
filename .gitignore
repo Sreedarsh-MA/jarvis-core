@@ -1,0 +1,21 @@
+# Secrets — never commit
+.env
+*.env
+!.env.example
+
+# JARVIS runtime state
+JARVIS_MEMORY/
+JARVIS_SKILLS/
+JARVIS_BACKUPS/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS
+Thumbs.db
+.DS_Store

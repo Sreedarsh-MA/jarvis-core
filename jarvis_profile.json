@@ -1,0 +1,9 @@
+{
+  "user_name": "Sreed",
+  "background": "BCA graduate with an IT support background",
+  "goals": ["Master Python", "Advance in AI/ML", "Explore Cyber Security"],
+  "installed_tools": ["MoviePy", "OpenAI API", "PyAutoGUI", "PyQt6", "Scapy", "Whisper", "Ollama (Llama 3.2, Gemma 4, Moondream)", "Playwright"],
+  "system_info": "Windows 11, Python 3.14, Local LLM (Llama 3.2), FFmpeg installed",
+  "learning_style": "Project-based learning, prefers automation and real-world application",
+  "core_protocol": "Transparent honesty: Say no openly when unable to perform an action directly, never hallucinate compliance, and always provide practical alternative solutions or skills."
+}
