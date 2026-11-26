@@ -734,7 +734,7 @@ def display_banner():
     
     console.print()
     console.print(Panel(
-        f"[bold bright_cyan]✻ J.A.R.V.I.S.[/bold bright_cyan] [dim]v2.4 (Claude Code style agent runtime)[/dim]\n\n"
+        f"[bold bright_cyan]✻ J.A.R.V.I.S.[/bold bright_cyan] [dim]v2.4 (tool-calling agent runtime)[/dim]\n\n"
         f"  [bold white]Model:[/bold white] {brain_label}   [dim]•[/dim]   "
         f"[bold white]Tools:[/bold white] {len(TOOL_SCHEMAS)} registered   [dim]•[/dim]   "
         f"[bold white]Mode:[/bold white] {auth_badge}   [dim]•[/dim]   "
