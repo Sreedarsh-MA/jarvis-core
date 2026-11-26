@@ -19,3 +19,6 @@ env/
 # OS
 Thumbs.db
 .DS_Store
+
+# Local tool checkouts
+jcode/
